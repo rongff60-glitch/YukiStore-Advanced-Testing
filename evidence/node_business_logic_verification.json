@@ -1,0 +1,220 @@
+{
+  "testedAt": "2026-11-16",
+  "execution": "Node.js vm fixture exercising real web/main.js",
+  "note": "This direct-Node verification is not a Maven/JUnit execution; Maven and Selenium have not been executed in this environment.",
+  "count": 30,
+  "passed": 30,
+  "failed": 0,
+  "tests": [
+    {
+      "caseId": "REG_REQUIRED_NAME",
+      "expected": "Họ và tên không được để trống!",
+      "actual": "Họ và tên không được để trống!",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "REG_REQUIRED_USERNAME",
+      "expected": "Tên đăng nhập không được để trống!",
+      "actual": "Tên đăng nhập không được để trống!",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "REG_REQUIRED_EMAIL",
+      "expected": "Địa chỉ email không được để trống!",
+      "actual": "Địa chỉ email không được để trống!",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "REG_BAD_EMAIL",
+      "expected": "Định dạng email không hợp lệ!",
+      "actual": "Định dạng email không hợp lệ!",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "REG_BAD_PHONE_9",
+      "expected": "Số điện thoại phải gồm đúng 10 chữ số và bắt đầu bằng số 0 (Ví dụ: 0912345678)!",
+      "actual": "Số điện thoại phải gồm đúng 10 chữ số và bắt đầu bằng số 0 (Ví dụ: 0912345678)!",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "REG_BAD_PHONE_NO_ZERO",
+      "expected": "Số điện thoại phải gồm đúng 10 chữ số và bắt đầu bằng số 0 (Ví dụ: 0912345678)!",
+      "actual": "Số điện thoại phải gồm đúng 10 chữ số và bắt đầu bằng số 0 (Ví dụ: 0912345678)!",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "REG_SHORT_PASSWORD",
+      "expected": "Mật khẩu phải có tối thiểu 6 ký tự!",
+      "actual": "Mật khẩu phải có tối thiểu 6 ký tự!",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "REG_PASSWORD_MISMATCH",
+      "expected": "Mật khẩu xác nhận không trùng khớp!",
+      "actual": "Mật khẩu xác nhận không trùng khớp!",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "REG_DUP_USERNAME",
+      "expected": "Tên đăng nhập này đã được sử dụng!",
+      "actual": "Tên đăng nhập này đã được sử dụng!",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "REG_DUP_EMAIL",
+      "expected": "Email này đã được đăng ký trước đó!",
+      "actual": "Email này đã được đăng ký trước đó!",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "REG_OK",
+      "expected": "testuser|login.html",
+      "actual": "testuser|login.html",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "LOGIN_REQUIRED_ID",
+      "expected": "Vui lòng nhập tên đăng nhập hoặc email!",
+      "actual": "Vui lòng nhập tên đăng nhập hoặc email!",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "LOGIN_REQUIRED_PASSWORD",
+      "expected": "Vui lòng nhập mật khẩu!",
+      "actual": "Vui lòng nhập mật khẩu!",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "LOGIN_WRONG_PASSWORD",
+      "expected": "❌ Tên đăng nhập hoặc mật khẩu không chính xác!",
+      "actual": "❌ Tên đăng nhập hoặc mật khẩu không chính xác!",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "LOGIN_BY_USERNAME",
+      "expected": "testuser|index.html",
+      "actual": "testuser|index.html",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "LOGIN_BY_EMAIL_CASE_INSENSITIVE",
+      "expected": "testuser|index.html",
+      "actual": "testuser|index.html",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "CART_CREATE",
+      "expected": "1:1",
+      "actual": "1:1",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "CART_CREATE_EXISTING",
+      "expected": "1:2",
+      "actual": "1:2",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "CART_READ_TOTAL",
+      "expected": "550000",
+      "actual": "550000",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "CART_UPDATE_PLUS",
+      "expected": "2",
+      "actual": "2",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "CART_UPDATE_MIN_ONE",
+      "expected": "1",
+      "actual": "1",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "CART_DELETE_CANCEL",
+      "expected": "1",
+      "actual": "1",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "CART_DELETE_CONFIRM",
+      "expected": "0",
+      "actual": "0",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "CART_CHECKOUT_GUEST_BLOCK",
+      "expected": "login.html",
+      "actual": "login.html",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "CART_CHECKOUT_EMPTY_BLOCK",
+      "expected": "BLOCKED",
+      "actual": "BLOCKED",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "VOUCHER_YUKI20",
+      "expected": "50000",
+      "actual": "50000",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "VOUCHER_FREESHIP",
+      "expected": "30000",
+      "actual": "30000",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "VOUCHER_INVALID",
+      "expected": "0",
+      "actual": "0",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "SHIPPING_BELOW_THRESHOLD",
+      "expected": "30000",
+      "actual": "30000",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "caseId": "SHIPPING_AT_THRESHOLD",
+      "expected": "0",
+      "actual": "0",
+      "status": "PASS",
+      "exitCode": 0
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+test\SOF309\Projects\ASM\YukiStore_ASM_Y1_Y4_VSCode_Brave_DaDongBo_20261130\YukiStore_ASM_Y1_Y4> 
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------< vn.yukistore:yukistore-advanced-ai-testing-asm >-----------
+[INFO] Building Yuki Store | Advanced Testing with AI - Y1 to Y4 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ yukistore-advanced-ai-testing-asm ---
+[INFO] skip non existing resourceDirectory E:\SOF309\Projects\ASM\YukiStore_ASM_Y1_Y4_VSCode_Brave_DaDongBo_20261130\YukiStore_ASM_Y1_Y4\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ yukistore-advanced-ai-testing-asm ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ yukistore-advanced-ai-testing-asm ---
+[INFO] skip non existing resourceDirectory E:\SOF309\Projects\ASM\YukiStore_ASM_Y1_Y4_VSCode_Brave_DaDongBo_20261130\YukiStore_ASM_Y1_Y4\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ yukistore-advanced-ai-testing-asm ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ yukistore-advanced-ai-testing-asm ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[WARNING] System property [headless], [browser] overwritten by user properties from Maven session
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running vn.yukistore.asm.ui.CartCrudUiTest
+Nov 30, 2026 10:32:00 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 158, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 158
+Nov 30, 2026 10:32:04 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 158, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 158
+Nov 30, 2026 10:32:10 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 158, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 158
+Nov 30, 2026 10:32:14 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 158, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 158
+Nov 30, 2026 10:32:17 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 158, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 158
+[ERROR] Tests run: 5, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 48.86 s <<< FAILURE! -- in vn.yukistore.asm.ui.CartCrudUiTest
+[ERROR] vn.yukistore.asm.ui.CartCrudUiTest.CART_UI_05_minimumQuantityIsOne -- Time elapsed: 31.42 s <<< ERROR!
+org.openqa.selenium.TimeoutException: 
+timeout: Timed out receiving message from renderer: 29.987
+  (Session info: chrome=158.0.8127.92)
+Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3079032faf0e7665c3be877c70eb1d79, get {url=http://127.0.0.1:52376/products.html}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.92, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\haizzz\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64281}, goog:processID: 22692, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64281/devtoo..., se:cdpVersion: 158.0.8127.92, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3079032faf0e7665c3be877c70eb1d79
+        at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+        at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+        at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+        at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+        at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+        at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+        at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+        at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:386)
+        at vn.yukistore.asm.infra.BrowserTestBase.openClean(BrowserTestBase.java:132)
+        at vn.yukistore.asm.ui.CartCrudUiTest.createAndOpenCart(CartCrudUiTest.java:14)
+        at vn.yukistore.asm.ui.CartCrudUiTest.CART_UI_05_minimumQuantityIsOne(CartCrudUiTest.java:58)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+        at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+        at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[INFO] Running vn.yukistore.asm.ui.LoginUiTest
+Nov 30, 2026 10:32:48 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 158, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 158
+Nov 30, 2026 10:32:59 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 158, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 158
+Nov 30, 2026 10:33:03 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 158, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 158
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 22.62 s -- in vn.yukistore.asm.ui.LoginUiTest
+[INFO] Running vn.yukistore.asm.ui.RegistrationUiTest
+Nov 30, 2026 10:33:11 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 158, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 158
+Nov 30, 2026 10:33:15 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 158, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 158
+Nov 30, 2026 10:33:18 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 158, returning the closest version; found: 155; Please update to a Selenium version that supports CDP version 158
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.17 s -- in vn.yukistore.asm.ui.RegistrationUiTest
+[INFO] Running vn.yukistore.asm.unit.BusinessRuleUnitTest
+[INFO] Tests run: 30, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.098 s -- in vn.yukistore.asm.unit.BusinessRuleUnitTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Errors: 
+[ERROR]   CartCrudUiTest.CART_UI_05_minimumQuantityIsOne:58->createAndOpenCart:14->BrowserTestBase.openClean:132 » Timeout timeout: Timed out receiving message from renderer: 29.987
+  (Session info: chrome=158.0.8127.92)
+Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3079032faf0e7665c3be877c70eb1d79, get {url=http://127.0.0.1:52376/products.html}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.92, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\haizzz\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64281}, goog:processID: 22692, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64281/devtoo..., se:cdpVersion: 158.0.8127.92, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3079032faf0e7665c3be877c70eb1d79
+[INFO] 
+[ERROR] Tests run: 41, Failures: 0, Errors: 1, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:27 min
+[INFO] Finished at: 2026-11-30T10:33:24+07:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.4:test (default-test) on project yukistore-advanced-ai-testing-asm: 
+[ERROR] 
+[ERROR] See E:\SOF309\Projects\ASM\YukiStore_ASM_Y1_Y4_VSCode_Brave_DaDongBo_20261130\YukiStore_ASM_Y1_Y4\target\surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

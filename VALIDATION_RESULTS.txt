@@ -1,0 +1,127 @@
+YUKI STORE - KIEM TRA GOI DONG BO (30/11/2026)
+Da kiem tra tai moi truong dong goi (Linux / Node / javac), KHONG co Maven va Brave Windows.
+Tep nay khong phai bao cao Maven Surefire moi.
+
+node_syntax
+{
+  "scripts/check-y1.cjs": "PASS",
+  "scripts/rag-retrieve.cjs": "PASS",
+  "scripts/start-site.cjs": "PASS",
+  "tests/js/business-case-runner.cjs": "PASS",
+  "web/main.js": "PASS"
+}
+
+business_case_expected_count
+30
+
+business_cases
+{
+  "total": 30,
+  "passed": 30,
+  "failed": 0,
+  "details": []
+}
+
+static_y1
+{
+  "exit": 0,
+  "report": {
+    "time": "2026-11-16",
+    "pageCount": 8,
+    "scanned": [
+      {
+        "page": "cart.html",
+        "references": 10
+      },
+      {
+        "page": "checkout.html",
+        "references": 8
+      },
+      {
+        "page": "detail.html",
+        "references": 8
+      },
+      {
+        "page": "index.html",
+        "references": 28
+      },
+      {
+        "page": "login.html",
+        "references": 8
+      },
+      {
+        "page": "products.html",
+        "references": 10
+      },
+      {
+        "page": "profile.html",
+        "references": 8
+      },
+      {
+        "page": "register.html",
+        "references": 8
+      }
+    ],
+    "errors": [],
+    "status": "PASS"
+  }
+}
+
+node_http
+{
+  "server_started": true,
+  "html_pages": {
+    "cart.html": 200,
+    "checkout.html": 200,
+    "detail.html": 200,
+    "index.html": 200,
+    "login.html": 200,
+    "products.html": 200,
+    "profile.html": 200,
+    "register.html": 200
+  },
+  "checked_pages": 8
+}
+
+javac_StaticWebServer
+{
+  "passed": true,
+  "message": ""
+}
+
+sync_checks
+{
+  "pom_junit": true,
+  "pom_selenium": true,
+  "pom_browser": true,
+  "brave_binary_select": true,
+  "local_setup_endpoint": true,
+  "event_domcontentloaded": true,
+  "old_onload_removed": true,
+  "python_server_removed": true,
+  "node_site": true
+}
+
+exact_js_from_prior_patch
+true
+
+KET LUAN: 30 business rules duoc Node VM chay tu mã web/main.js that; khong co xac nhan Selenium/JUnit 41/41 moi tai day.
+Tren may Windows co Maven va Brave, can chay: mvn "-Dbrowser=brave" "-Dheadless=false" test
+Neu BUILD SUCCESS va Tests run: 41, Failures: 0, Errors: 0 thi moi co ket qua cua goi dong bo nay.
+
+============================================================
+BAN VA KHAC PHUC RENDERER TIMEOUT (30/11/2026) - KIEM CHUNG MOI
+============================================================
+Nguon: ZIP dong bo 30/11/2026; website JS/HTML/CSS khong thay doi.
+- Node.js: 30/30 test nghiep vu PASS tu web/main.js that.
+- node --check: web/main.js, tests/js/business-case-runner.cjs, scripts/start-site.cjs PASS.
+- scripts/check-y1.cjs: 8 trang HTML, 0 loi tham chieu noi bo.
+- javac: StaticWebServer.java PASS (OpenJDK 21, source Java 17 tuong thich).
+- HTTP Java server: 8/8 trang HTML + /__selenium_setup__.html nhan HTTP 200.
+- Java server CSP: mac dinh bat, tuy chon -Dtest.allowExternalAssets=true tat CSP da kiem chung.
+- pom.xml: parse XML hop le.
+- Khong chay Maven/Selenium/Brave Windows trong moi truong dong goi; KHONG khang dinh 41/41 PASS.
+- Renderer error goc: log thuc te nguoi hoc 30/11/2026, 40/41, CART_UI_05 bi timeout khi driver.get(products.html).
+- Su thay doi: Selenium PageLoadStrategy.NONE; cho DOM/functional marker; bo chan network resource ngoai trong Java test server, va Cart UI openPage.
+- KET QUA SAU VA CAN XAC NHAN TREN WINDOWS: mvn "-Dbrowser=brave" "-Dheadless=false" test
+============================================================

@@ -1,0 +1,10 @@
+MÔ HÌNH: ChatGPT GPT-6 (OpenAI), ngày 16/11/2026.
+LOẠI: Prompt tái lập quy trình sinh tài liệu (đã chuẩn hóa thành yêu cầu có thể tự chạy lại; không khẳng định đây là nguyên văn chat).
+
+[Bối cảnh truy xuất]
+Assignment.pdf: Y1 sử dụng dự án web cũ; Y2 cần kỹ thuật test case, Gen AI + RAG cung cấp business rule, prompt và 2 phiên bản; Y3 Java JUnit; Y4 Selenium tự động đăng ký, đăng nhập và CRUD giao diện.
+Business rules: toàn bộ bảng BR-REG-01...BR-VOUCH-01 trong docs/02_Business_Rules.md.
+Mã thực tế: web/main.js, web/register.html, web/login.html, web/products.html, web/cart.html.
+
+[Prompt]
+Đóng vai chuyên gia Java Automation Test và kỹ sư QA. Hãy dùng DUY NHẤT business rules được truy xuất ở trên để thiết kế Test Plan ngắn gọn và test case có mã ID, điều kiện trước, bước chạy, dữ liệu kiểm thử, kết quả kỳ vọng, mức độ ưu tiên, kỹ thuật kiểm thử và tham chiếu business rule. Dùng EP, BVA, bảng quyết định, kiểm thử chuyển trạng thái. Tập trung vào đăng ký, đăng nhập, CRUD giỏ hàng, voucher, phí vận chuyển. Không tự bịa REST API, Controller, backend, database hoặc trang quản trị sản phẩm. Đề xuất cách dùng Maven JUnit gọi thực thi hàm JavaScript gốc và Selenium Page Object Model để kiểm thử giao diện. Đánh dấu rõ test chưa chạy và rủi ro.

@@ -1,0 +1,40 @@
+{
+  "time": "2026-11-16",
+  "pageCount": 8,
+  "scanned": [
+    {
+      "page": "cart.html",
+      "references": 10
+    },
+    {
+      "page": "checkout.html",
+      "references": 8
+    },
+    {
+      "page": "detail.html",
+      "references": 8
+    },
+    {
+      "page": "index.html",
+      "references": 28
+    },
+    {
+      "page": "login.html",
+      "references": 8
+    },
+    {
+      "page": "products.html",
+      "references": 10
+    },
+    {
+      "page": "profile.html",
+      "references": 8
+    },
+    {
+      "page": "register.html",
+      "references": 8
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

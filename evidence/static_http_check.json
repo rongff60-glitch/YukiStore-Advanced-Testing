@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-16",
+  "result": "PASS",
+  "method": "Python HTTP static server + urllib HTTP GET; browser behavior not verified",
+  "files": {
+    "index.html": {
+      "status": 200,
+      "bytes": 10329
+    },
+    "products.html": {
+      "status": 200,
+      "bytes": 6383
+    },
+    "detail.html": {
+      "status": 200,
+      "bytes": 2663
+    },
+    "cart.html": {
+      "status": 200,
+      "bytes": 2923
+    },
+    "checkout.html": {
+      "status": 200,
+      "bytes": 6529
+    },
+    "login.html": {
+      "status": 200,
+      "bytes": 3167
+    },
+    "register.html": {
+      "status": 200,
+      "bytes": 4660
+    },
+    "profile.html": {
+      "status": 200,
+      "bytes": 5455
+    },
+    "main.js": {
+      "status": 200,
+      "bytes": 48652
+    },
+    "style1.css": {
+      "status": 200,
+      "bytes": 27543
+    }
+  }
+}

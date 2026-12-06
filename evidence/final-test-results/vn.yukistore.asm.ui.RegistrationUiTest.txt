@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: vn.yukistore.asm.ui.RegistrationUiTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.286 s -- in vn.yukistore.asm.ui.RegistrationUiTest
